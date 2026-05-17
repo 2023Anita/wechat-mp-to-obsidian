@@ -1,0 +1,24 @@
+{
+  "name": "wechat-mp-to-obsidian",
+  "version": "0.1.0",
+  "description": "Sync WeChat Official Account articles from wechat-article-exporter into an Obsidian vault.",
+  "type": "module",
+  "bin": {
+    "wechat-mp-to-obsidian": "./scripts/sync-wechat-mp.mjs"
+  },
+  "scripts": {
+    "check": "node --check scripts/sync-wechat-mp.mjs",
+    "help": "node scripts/sync-wechat-mp.mjs --help"
+  },
+  "keywords": [
+    "obsidian",
+    "wechat",
+    "wechat-official-account",
+    "markdown",
+    "knowledge-management"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

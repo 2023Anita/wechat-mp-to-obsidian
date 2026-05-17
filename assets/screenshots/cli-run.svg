@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="880" viewBox="0 0 1400 880">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <style>
+      .title{font:700 42px ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#f8fafc}
+      .sub{font:500 21px ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#94a3b8}
+      .mono{font:600 25px ui-monospace,SFMono-Regular,Menlo,monospace;fill:#d1fae5}
+      .muted{font:600 22px ui-monospace,SFMono-Regular,Menlo,monospace;fill:#94a3b8}
+      .ok{font:700 22px ui-monospace,SFMono-Regular,Menlo,monospace;fill:#34d399}
+      .warn{font:700 22px ui-monospace,SFMono-Regular,Menlo,monospace;fill:#fbbf24}
+    </style>
+  </defs>
+  <rect width="1400" height="880" rx="36" fill="url(#bg)"/>
+  <circle cx="1170" cy="132" r="180" fill="#22d3ee" opacity=".08"/>
+  <circle cx="205" cy="780" r="240" fill="#8b5cf6" opacity=".08"/>
+  <text x="96" y="96" class="title">CLI-first workflow</text>
+  <text x="96" y="132" class="sub">Readable output, masked IDs, explicit sync summary</text>
+  <g transform="translate(96 185)">
+    <rect width="1208" height="560" rx="24" fill="#020617" stroke="#243244"/>
+    <rect width="1208" height="54" rx="24" fill="#111827"/>
+    <circle cx="34" cy="27" r="8" fill="#ef4444"/>
+    <circle cx="62" cy="27" r="8" fill="#f59e0b"/>
+    <circle cx="90" cy="27" r="8" fill="#22c55e"/>
+    <text x="32" y="105" class="muted">$ export WECHAT_EXPORTER_BASE_URL=http://127.0.0.1:3000</text>
+    <text x="32" y="150" class="muted">$ export WECHAT_EXPORTER_AUTH_KEY=********************************</text>
+    <text x="32" y="205" class="mono">$ node scripts/sync-wechat-mp.mjs --accounts "Account A,Account B" --limit 10</text>
+    <text x="32" y="275" class="ok">公众号：Account A</text>
+    <text x="32" y="318" class="muted">fakeid：Mzk1...OA==</text>
+    <text x="32" y="361" class="ok">[写入] raw/threads/wechat-Account-A-2026-05-17-title.md</text>
+    <text x="32" y="404" class="ok">[跳过] already synced source_url</text>
+    <text x="32" y="475" class="warn">同步摘要</text>
+    <text x="32" y="518" class="muted">checked: 20   written: 8   enriched: 0   skipped: 12   failed: 0</text>
+  </g>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="880" viewBox="0 0 1400 880">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#17132a"/>
+    </linearGradient>
+    <style>
+      .title{font:700 42px ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#f8fafc}
+      .sub{font:500 21px ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#b7c2d8}
+      .h{font:800 30px ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#f8fafc}
+      .body{font:500 22px ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#cbd5e1}
+      .mono{font:600 18px ui-monospace,SFMono-Regular,Menlo,monospace;fill:#a7f3d0}
+      .key{fill:#67e8f9}
+    </style>
+  </defs>
+  <rect width="1400" height="880" rx="36" fill="url(#bg)"/>
+  <text x="96" y="96" class="title">Obsidian-ready notes</text>
+  <text x="96" y="132" class="sub">Frontmatter, source URL, body content, and optional managed sections</text>
+  <g transform="translate(96 190)">
+    <rect width="338" height="575" rx="22" fill="#0b1020" stroke="#2b3550"/>
+    <text x="30" y="52" class="h">raw/threads</text>
+    <rect x="30" y="88" width="278" height="54" rx="12" fill="#111827"/>
+    <text x="52" y="123" class="body">wechat-Account-...</text>
+    <rect x="30" y="158" width="278" height="54" rx="12" fill="#111827"/>
+    <text x="52" y="193" class="body">wechat-Account-...</text>
+    <rect x="30" y="228" width="278" height="54" rx="12" fill="#111827"/>
+    <text x="52" y="263" class="body">wechat-Account-...</text>
+    <rect x="30" y="318" width="278" height="142" rx="14" fill="#10162b" stroke="#334155"/>
+    <text x="52" y="360" class="mono">.wechat-mp-sync-state.json</text>
+    <text x="52" y="398" class="body">local dedupe only</text>
+    <text x="52" y="430" class="body">no credentials</text>
+  </g>
+  <g transform="translate(480 190)">
+    <rect width="824" height="575" rx="22" fill="#f8fafc"/>
+    <rect x="0" y="0" width="824" height="70" rx="22" fill="#ede9fe"/>
+    <text x="34" y="45" font-family="ui-sans-serif,system-ui" font-size="25" font-weight="800" fill="#312e81">wechat-Example-2026-05-17-title.md</text>
+    <text x="42" y="116" class="mono key">source_url:</text>
+    <text x="190" y="116" class="mono" fill="#334155">"https://mp.weixin.qq.com/s/example"</text>
+    <text x="42" y="150" class="mono key">source_platform:</text>
+    <text x="242" y="150" class="mono" fill="#334155">wechat_mp</text>
+    <text x="42" y="184" class="mono key">author:</text>
+    <text x="145" y="184" class="mono" fill="#334155">"Example Account"</text>
+    <text x="42" y="218" class="mono key">published:</text>
+    <text x="175" y="218" class="mono" fill="#334155">"2026-05-17"</text>
+    <text x="42" y="286" font-family="ui-sans-serif,system-ui" font-size="36" font-weight="850" fill="#0f172a"># Example Article Title</text>
+    <text x="42" y="338" font-family="ui-sans-serif,system-ui" font-size="22" fill="#475569">&gt; 来源：Example Account</text>
+    <text x="42" y="375" font-family="ui-sans-serif,system-ui" font-size="22" fill="#475569">&gt; 原文：https://mp.weixin.qq.com/s/example</text>
+    <text x="42" y="445" font-family="ui-sans-serif,system-ui" font-size="24" fill="#1e293b">Markdown content is written here for reading, search, backlinks,</text>
+    <text x="42" y="482" font-family="ui-sans-serif,system-ui" font-size="24" fill="#1e293b">tagging, and long-term personal knowledge workflows.</text>
+  </g>
+</svg>

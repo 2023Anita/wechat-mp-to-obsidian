@@ -1,0 +1,12 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+node_modules/
+tmp/
+dist/
+*.log
+
+# Local sync output and secrets should never be committed.
+.wechat-mp-sync-state.json
+*.local.md
